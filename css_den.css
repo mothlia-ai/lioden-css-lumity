@@ -1,11 +1,10 @@
-﻿```css
-@import url('https://fonts.googleapis.com/css2?family=Germania+One&display=swap');
+﻿@import url('https://fonts.googleapis.com/css2?family=Germania+One&display=swap');
 
 body {
   background: url('https://pbs.twimg.com/media/EfBD66PUEAE8eX3?format=jpg&name=medium') center center fixed;
   background-size: 100%;
   font-family: Germania One;
-  color: #e1c8ec;
+  color: #E1C8EC;
   cursor: url('https://i.ibb.co/nc5J9MT/Hooo2.png'), auto !important;
 }
 
@@ -46,7 +45,7 @@ body {
 }
 
 .container.main {
-  background: rgba(73, 10, 115, 0.2);
+  background: rgba(73, 10, 115, 0.4);
   border-style: double !important;
   box-shadow: none;
   border-radius: 5px;
